@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integración por Sustitución</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/algebrite/dist/algebrite.bundle-for-browser.min.js"></script>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>Integración por Sustitución</h1>
+
+    <p>Escribe una función para integrar:</p>
+
+    <ul>
+        <li>2*x*e^(x^2)</li>
+        <li>x/(x^2+1)</li>
+        <li>3*x^2*(x^3+1)^5</li>
+        <li>cos(3*x)</li>
+        <li>1/(2*x+1)</li>
+    </ul>
+
+    <input
+        type="text"
+        id="funcion"
+        placeholder="Ejemplo: 2*x*e^(x^2)"
+    >
+
+    <div class="botones">
+        <button onclick="resolver()">Integrar</button>
+        <button onclick="limpiar()">Limpiar</button>
+    </div>
+
+    <div id="resultado">
+        Esperando entrada...
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
